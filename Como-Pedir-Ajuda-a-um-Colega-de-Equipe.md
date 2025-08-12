@@ -34,7 +34,7 @@ Seguir estas orientações ajuda a economizar tempo e evita trocas desnecessári
 
 ## 💬 Exemplos de pedidos bem estruturados
 
-### Exemplo 1 — Dúvida sobre implementação
+#### 1️⃣ Dúvida sobre implementação
 
 > **Projeto:** Site da Foxter<br>
   **Tarefa:** [link.pro.hub.com](#)<br>
@@ -46,7 +46,7 @@ Seguir estas orientações ajuda a economizar tempo e evita trocas desnecessári
 
 ---
 
-### 2️⃣ Erro técnico com print
+#### 2️⃣ Erro técnico com print
 
 > Boa tarde, estou trabalhando no projeto **API de Pagamentos** e preciso de uma ajuda com a integração do gateway XYZ.<br>
 > Eu preciso corrigir a comunicação para permitir que pagamentos via cartão sejam processados normalmente.<br><br>
@@ -61,7 +61,7 @@ Seguir estas orientações ajuda a economizar tempo e evita trocas desnecessári
 
 ---
 
-### 3️⃣ Pedido de opinião
+#### 3️⃣ Pedido de opinião
 
 > Opa, preciso de uma segunda opinião sobre esse sistema que fiz para o **Gerador de relatórios**.
 > A ideia é processar os dados em uma stream mágica para diminuir o uso de memória, mas acho que pode ter ficado muito complexo para ler.<br>
