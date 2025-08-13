@@ -1,5 +1,3 @@
-# 📚 Como Pedir Ajuda a um Colega de Equipe
-
 Quando precisar de ajuda com uma dúvida ou tarefa, é importante fornecer contexto suficiente para que seu colega consiga entender e responder rapidamente.<br>
 Seguir estas orientações ajuda a economizar tempo e evita trocas desnecessárias de mensagens.
 
