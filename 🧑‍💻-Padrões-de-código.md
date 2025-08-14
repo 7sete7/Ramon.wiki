@@ -17,9 +17,9 @@ O uso de **Inteligência Artificial para geração de código é encorajado**, d
    1.1 [KISS](#kiss)\
    1.2 [DRY](#dry)\
    1.3 [Nomes Descritivos](#nomes-descritivos)\
-   1.4 [Tratamento Consistente de Erros](#tratamento-consistente-de-erros)\
+   1.4 [Tratamento Consistente de Erros](#tratamento-consistente-de-erros)
 2. [Estratégias](#estratégias)\
-   2.1 [Early Return](#early-return)\
+   2.1 [Early Return](#early-return)
 3. [O que evitar](#o-que-evitar)\
    3.1 [Logs de Debug no Código](#logs-de-debug-no-código)\
    3.2 [Funções Muito Grandes](#funções-muito-grandes)\
