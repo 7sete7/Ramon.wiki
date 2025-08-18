@@ -70,7 +70,7 @@
 
 ## 🧩 Exemplo de fluxo enxuto (realista)
 
-**Problema:** preciso buscar um contato por qualquer identificador fornecido
+**Problema:** preciso buscar um contato por qualquer identificador fornecido.  
 **Plano:** criar uma função que receba o identificador, decida como buscá-lo, valide e retorne o contato
 
 Prompt: Me ajude a criar uma função fetchContactBy({ email, phone, code, id }): Contact, onde cada parâmetro é opcional mas pelo menos um deve ser fornecido. A função deve: validar o input, montar um filtro para o mongodb, buscar na collection data.Contact e retornar o primeiro contato encontrado ou undefined. Implemente também um cache para o input, que seja mantido por 24h.
