@@ -1,6 +1,5 @@
-# 🪲 Guia prático - Como se aproximar e corrigir bugs desconhecidos
 
-📑 Sumário
+📑 Em resumo
 
 Coleta de informações -> Criação de ideias (hipóteses iniciais) -> Reprodução do erro -> Isolamento do problema -> \
 Testar hipóteses -> Correção mínima -> validação -> Revisão -> Comunicar e encerrar
